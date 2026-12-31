@@ -46,6 +46,72 @@
       }
     },
     {
+      "id": "io.github.trithucnen-max.invoice",
+      "name": "Zagi Invoice (Xinvoice)",
+      "repo": "trithucnen-max/zagi-invoice",
+      "summary": "Tra cứu MST (GDT API), lập hoá đơn nháp, phát hành hoá đơn điện tử chuẩn NĐ 123 / TT 78 qua Xinvoice (Casso), tải PDF/XML và gửi lại email.",
+      "author": "Zagi Community",
+      "category": "finance",
+      "icon": "https://raw.githubusercontent.com/trithucnen-max/zagi-invoice/main/icon.svg",
+      "homepage": "https://github.com/trithucnen-max/zagi-invoice",
+      "featured": true,
+      "minZagiVersion": "4.0.0",
+      "i18n": {
+        "en": {
+          "name": "Zagi Invoice (Xinvoice)",
+          "summary": "Look up Vietnam tax IDs (GDT API), create drafts, issue e-invoices via Xinvoice (Casso), download PDF/XML and resend email."
+        },
+        "zh-CN": {
+          "name": "Zagi Invoice (Xinvoice)",
+          "summary": "查询越南税号（GDT API）、创建草稿、通过 Xinvoice (Casso) 开具电子发票、下载 PDF/XML 并重发邮件。"
+        }
+      }
+    },
+    {
+      "id": "io.github.trithucnen-max.followup-radar",
+      "name": "Zagi Follow-up Radar",
+      "repo": "trithucnen-max/zagi-followup-radar",
+      "summary": "Quét khách hàng im lặng (24h / 3 ngày / 7 ngày), chấm điểm ưu tiên, soạn tin nhắn nhắc khéo bằng AI cục bộ và duyệt gửi 1 chạm.",
+      "author": "Zagi Community",
+      "category": "productivity",
+      "icon": "https://raw.githubusercontent.com/trithucnen-max/zagi-followup-radar/main/icon.svg",
+      "homepage": "https://github.com/trithucnen-max/zagi-followup-radar",
+      "featured": true,
+      "minZagiVersion": "4.0.0",
+      "i18n": {
+        "en": {
+          "name": "Zagi Follow-up Radar",
+          "summary": "Detect silent leads (24h / 3d / 7d), score buying intent, draft follow-ups with local AI and send in one click."
+        },
+        "zh-CN": {
+          "name": "Zagi Follow-up Radar",
+          "summary": "扫描沉默客户（24小时/3天/7天）、评估购买意向、用本地 AI 起草跟进消息并一键发送。"
+        }
+      }
+    },
+    {
+      "id": "io.github.trithucnen-max.voice-content",
+      "name": "Zagi Voice → Content",
+      "repo": "trithucnen-max/zagi-voice-content",
+      "summary": "Biến bản chép lời cuộc gọi thành FAQ thật, insight khách hàng và kịch bản video ngắn 30–60s kèm tự động ẩn thông tin cá nhân (PII).",
+      "author": "Zagi Community",
+      "category": "ai",
+      "icon": "https://raw.githubusercontent.com/trithucnen-max/zagi-voice-content/main/icon.svg",
+      "homepage": "https://github.com/trithucnen-max/zagi-voice-content",
+      "featured": true,
+      "minZagiVersion": "4.0.0",
+      "i18n": {
+        "en": {
+          "name": "Zagi Voice → Content",
+          "summary": "Turn call transcripts into real FAQs, customer insights and 30–60s short video scripts with automatic PII masking."
+        },
+        "zh-CN": {
+          "name": "Zagi Voice → Content",
+          "summary": "将通话转录稿转化为真实 FAQ、客户洞察与 30–60 秒短视频脚本，并自动脱敏个人隐私。"
+        }
+      }
+    },
+    {
       "id": "io.github.trithucnen-max.fintrack",
       "name": "FinTrack",
       "repo": "trithucnen-max/fintrack-zagi-app",
