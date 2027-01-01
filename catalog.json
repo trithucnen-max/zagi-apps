@@ -47,9 +47,9 @@
     },
     {
       "id": "io.github.trithucnen-max.invoice",
-      "name": "Zagi Invoice (Xinvoice)",
+      "name": "Zagi Invoice (Xinvoice) (Beta)",
       "repo": "trithucnen-max/zagi-invoice",
-      "summary": "Tra cứu MST (GDT API), lập hoá đơn nháp, phát hành hoá đơn điện tử chuẩn NĐ 123 / TT 78 qua Xinvoice (Casso), tải PDF/XML và gửi lại email.",
+      "summary": "Tra cứu MST (GDT API), lập hoá đơn nháp, phát hành hoá đơn điện tử chuẩn NĐ 123 / TT 78 qua Xinvoice (Casso), tải PDF/XML và gửi lại email. [Beta — góp ý: dinhthuyduong86@gmail.com]",
       "author": "Zagi Community",
       "category": "finance",
       "icon": "https://raw.githubusercontent.com/trithucnen-max/zagi-invoice/main/icon.svg",
@@ -58,20 +58,20 @@
       "minZagiVersion": "4.0.0",
       "i18n": {
         "en": {
-          "name": "Zagi Invoice (Xinvoice)",
-          "summary": "Look up Vietnam tax IDs (GDT API), create drafts, issue e-invoices via Xinvoice (Casso), download PDF/XML and resend email."
+          "name": "Zagi Invoice (Xinvoice) (Beta)",
+          "summary": "Look up Vietnam tax IDs (GDT API), create drafts, issue e-invoices via Xinvoice (Casso), download PDF/XML and resend email. [Beta — feedback: dinhthuyduong86@gmail.com]"
         },
         "zh-CN": {
-          "name": "Zagi Invoice (Xinvoice)",
-          "summary": "查询越南税号（GDT API）、创建草稿、通过 Xinvoice (Casso) 开具电子发票、下载 PDF/XML 并重发邮件。"
+          "name": "Zagi Invoice (Xinvoice) (Beta)",
+          "summary": "查询越南税号（GDT API）、创建草稿、通过 Xinvoice (Casso) 开具电子发票、下载 PDF/XML 并重发邮件。[Beta — 反馈: dinhthuyduong86@gmail.com]"
         }
       }
     },
     {
       "id": "io.github.trithucnen-max.followup-radar",
-      "name": "Zagi Follow-up Radar",
+      "name": "Zagi Follow-up Radar (Beta)",
       "repo": "trithucnen-max/zagi-followup-radar",
-      "summary": "Quét khách hàng im lặng (24h / 3 ngày / 7 ngày), chấm điểm ưu tiên, soạn tin nhắn nhắc khéo bằng AI cục bộ và duyệt gửi 1 chạm.",
+      "summary": "Quét khách hàng im lặng (24h / 3 ngày / 7 ngày), chấm điểm ưu tiên, soạn tin nhắn nhắc khéo bằng AI cục bộ và duyệt gửi 1 chạm. [Beta — góp ý: dinhthuyduong86@gmail.com]",
       "author": "Zagi Community",
       "category": "productivity",
       "icon": "https://raw.githubusercontent.com/trithucnen-max/zagi-followup-radar/main/icon.svg",
@@ -80,20 +80,20 @@
       "minZagiVersion": "4.0.0",
       "i18n": {
         "en": {
-          "name": "Zagi Follow-up Radar",
-          "summary": "Detect silent leads (24h / 3d / 7d), score buying intent, draft follow-ups with local AI and send in one click."
+          "name": "Zagi Follow-up Radar (Beta)",
+          "summary": "Detect silent leads (24h / 3d / 7d), score buying intent, draft follow-ups with local AI and send in one click. [Beta — feedback: dinhthuyduong86@gmail.com]"
         },
         "zh-CN": {
-          "name": "Zagi Follow-up Radar",
-          "summary": "扫描沉默客户（24小时/3天/7天）、评估购买意向、用本地 AI 起草跟进消息并一键发送。"
+          "name": "Zagi Follow-up Radar (Beta)",
+          "summary": "扫描沉默客户（24小时/3天/7天）、评估购买意向、用本地 AI 起草跟进消息并一键发送。[Beta — 反馈: dinhthuyduong86@gmail.com]"
         }
       }
     },
     {
       "id": "io.github.trithucnen-max.voice-content",
-      "name": "Zagi Voice → Content",
+      "name": "Zagi Voice → Content (Beta)",
       "repo": "trithucnen-max/zagi-voice-content",
-      "summary": "Biến bản chép lời cuộc gọi thành FAQ thật, insight khách hàng và kịch bản video ngắn 30–60s kèm tự động ẩn thông tin cá nhân (PII).",
+      "summary": "Biến bản chép lời cuộc gọi thành FAQ thật, insight khách hàng và kịch bản video ngắn 30–60s kèm tự động ẩn thông tin cá nhân (PII). [Beta — góp ý: dinhthuyduong86@gmail.com]",
       "author": "Zagi Community",
       "category": "ai",
       "icon": "https://raw.githubusercontent.com/trithucnen-max/zagi-voice-content/main/icon.svg",
@@ -102,20 +102,20 @@
       "minZagiVersion": "4.0.0",
       "i18n": {
         "en": {
-          "name": "Zagi Voice → Content",
-          "summary": "Turn call transcripts into real FAQs, customer insights and 30–60s short video scripts with automatic PII masking."
+          "name": "Zagi Voice → Content (Beta)",
+          "summary": "Turn call transcripts into real FAQs, customer insights and 30–60s short video scripts with automatic PII masking. [Beta — feedback: dinhthuyduong86@gmail.com]"
         },
         "zh-CN": {
-          "name": "Zagi Voice → Content",
-          "summary": "将通话转录稿转化为真实 FAQ、客户洞察与 30–60 秒短视频脚本，并自动脱敏个人隐私。"
+          "name": "Zagi Voice → Content (Beta)",
+          "summary": "将通话转录稿转化为真实 FAQ、客户洞察与 30–60 秒短视频脚本，并自动脱敏个人隐私。[Beta — 反馈: dinhthuyduong86@gmail.com]"
         }
       }
     },
     {
       "id": "io.github.trithucnen-max.group-guard",
-      "name": "Zagi Group Guard",
+      "name": "Zagi Group Guard (Beta)",
       "repo": "trithucnen-max/zagi-group-guard",
-      "summary": "Trực ban & chống spam nhóm tự động: chặn link lạ, từ khoá cấm (kể cả lách chữ), thang nhắc nhở 3 nấc và bảng xếp hạng thành viên tích cực tuần.",
+      "summary": "Trực ban & chống spam nhóm tự động: chặn link lạ, từ khoá cấm (kể cả lách chữ), thang nhắc nhở 3 nấc và bảng xếp hạng thành viên tích cực tuần. [Beta — góp ý: dinhthuyduong86@gmail.com]",
       "author": "Zagi Community",
       "category": "productivity",
       "icon": "https://raw.githubusercontent.com/trithucnen-max/zagi-group-guard/main/icon.svg",
@@ -124,20 +124,20 @@
       "minZagiVersion": "4.0.0",
       "i18n": {
         "en": {
-          "name": "Zagi Group Guard",
-          "summary": "Automated group moderation with 3-tier strikes, anti-link/anti-spam rules, admin exemptions, and a quality-weighted weekly leaderboard."
+          "name": "Zagi Group Guard (Beta)",
+          "summary": "Automated group moderation with 3-tier strikes, anti-link/anti-spam rules, admin exemptions, and a quality-weighted weekly leaderboard. [Beta — feedback: dinhthuyduong86@gmail.com]"
         },
         "zh-CN": {
-          "name": "Zagi Group Guard",
-          "summary": "群组自动值守与反垃圾：拦截陌生链接、违禁词与刷屏，支持三级提醒与周活跃排行榜。"
+          "name": "Zagi Group Guard (Beta)",
+          "summary": "群组自动值守与反垃圾：拦截陌生链接、违禁词与刷屏，支持三级提醒与周活跃排行榜。[Beta — 反馈: dinhthuyduong86@gmail.com]"
         }
       }
     },
     {
       "id": "io.github.trithucnen-max.boss-brief",
-      "name": "Zagi Boss Brief",
+      "name": "Zagi Boss Brief (Beta)",
       "repo": "trithucnen-max/zagi-boss-brief",
-      "summary": "Bản tin điều hành tự động 08:00 sáng & 21:00 tối: Top khách chờ phản hồi, Task ERP quá hạn/hôm nay, và gộp dữ liệu từ Group Guard, Radar, Call Transcriber.",
+      "summary": "Bản tin điều hành tự động 08:00 sáng & 21:00 tối: Top khách chờ phản hồi, Task ERP quá hạn/hôm nay, và gộp dữ liệu từ Group Guard, Radar, Call Transcriber. [Beta — góp ý: dinhthuyduong86@gmail.com]",
       "author": "Zagi Community",
       "category": "productivity",
       "icon": "https://raw.githubusercontent.com/trithucnen-max/zagi-boss-brief/main/icon.svg",
@@ -146,12 +146,12 @@
       "minZagiVersion": "4.0.0",
       "i18n": {
         "en": {
-          "name": "Zagi Boss Brief",
-          "summary": "Automated 08:00 morning and 21:00 evening executive briefs summarizing waiting customers, ERP tasks, and optional cross-plugin stats."
+          "name": "Zagi Boss Brief (Beta)",
+          "summary": "Automated 08:00 morning and 21:00 evening executive briefs summarizing waiting customers, ERP tasks, and optional cross-plugin stats. [Beta — feedback: dinhthuyduong86@gmail.com]"
         },
         "zh-CN": {
-          "name": "Zagi Boss Brief",
-          "summary": "每日 08:00 与 21:00 自动发送经营简报：待回复客户、ERP 逾期/今日任务及跨插件汇总。"
+          "name": "Zagi Boss Brief (Beta)",
+          "summary": "每日 08:00 与 21:00 自动发送经营简报：待回复客户、ERP 逾期/今日任务及跨插件汇总。[Beta — 反馈: dinhthuyduong86@gmail.com]"
         }
       }
     },
