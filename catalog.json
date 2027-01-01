@@ -112,6 +112,50 @@
       }
     },
     {
+      "id": "io.github.trithucnen-max.group-guard",
+      "name": "Zagi Group Guard",
+      "repo": "trithucnen-max/zagi-group-guard",
+      "summary": "Trực ban & chống spam nhóm tự động: chặn link lạ, từ khoá cấm (kể cả lách chữ), thang nhắc nhở 3 nấc và bảng xếp hạng thành viên tích cực tuần.",
+      "author": "Zagi Community",
+      "category": "productivity",
+      "icon": "https://raw.githubusercontent.com/trithucnen-max/zagi-group-guard/main/icon.svg",
+      "homepage": "https://github.com/trithucnen-max/zagi-group-guard",
+      "featured": true,
+      "minZagiVersion": "4.0.0",
+      "i18n": {
+        "en": {
+          "name": "Zagi Group Guard",
+          "summary": "Automated group moderation with 3-tier strikes, anti-link/anti-spam rules, admin exemptions, and a quality-weighted weekly leaderboard."
+        },
+        "zh-CN": {
+          "name": "Zagi Group Guard",
+          "summary": "群组自动值守与反垃圾：拦截陌生链接、违禁词与刷屏，支持三级提醒与周活跃排行榜。"
+        }
+      }
+    },
+    {
+      "id": "io.github.trithucnen-max.boss-brief",
+      "name": "Zagi Boss Brief",
+      "repo": "trithucnen-max/zagi-boss-brief",
+      "summary": "Bản tin điều hành tự động 08:00 sáng & 21:00 tối: Top khách chờ phản hồi, Task ERP quá hạn/hôm nay, và gộp dữ liệu từ Group Guard, Radar, Call Transcriber.",
+      "author": "Zagi Community",
+      "category": "productivity",
+      "icon": "https://raw.githubusercontent.com/trithucnen-max/zagi-boss-brief/main/icon.svg",
+      "homepage": "https://github.com/trithucnen-max/zagi-boss-brief",
+      "featured": true,
+      "minZagiVersion": "4.0.0",
+      "i18n": {
+        "en": {
+          "name": "Zagi Boss Brief",
+          "summary": "Automated 08:00 morning and 21:00 evening executive briefs summarizing waiting customers, ERP tasks, and optional cross-plugin stats."
+        },
+        "zh-CN": {
+          "name": "Zagi Boss Brief",
+          "summary": "每日 08:00 与 21:00 自动发送经营简报：待回复客户、ERP 逾期/今日任务及跨插件汇总。"
+        }
+      }
+    },
+    {
       "id": "io.github.trithucnen-max.fintrack",
       "name": "FinTrack",
       "repo": "trithucnen-max/fintrack-zagi-app",
